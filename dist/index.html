@@ -5,11 +5,33 @@
     <link rel="icon" href="./favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>生日快乐！</title>
-    <script type="module" crossorigin src="./assets/main-83aea059.js"></script>
-    <link rel="stylesheet" href="./assets/index-d0413881.css">
+    <script type="module" crossorigin src="/birthday-site-new/assets/index-b005ca7a.js"></script>
+    <link rel="stylesheet" href="/birthday-site-new/assets/index-d0413881.css">
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <!-- 简洁首页：欢迎信息 + 导航 -->
+      <header style="text-align:center; padding:48px 16px; background:linear-gradient(135deg,#ffdde1,#ee9ca7);">
+        <h1 style="margin:0; font-size:2.4rem; color:#fff;">生日快乐！</h1>
+        <p style="color:#fff; margin-top:8px;">给尧亚敏的一份小小心意 — 点击下面的入口浏览祝福、相册或留言</p>
+      </header>
+
+      <main style="max-width:900px; margin:48px auto; padding:0 16px; text-align:center;">
+        <nav style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+          <a href="#/" style="display:inline-block; padding:12px 20px; background:#ff69b4; color:#fff; border-radius:10px; text-decoration:none;">首页</a>
+          <a href="#/wishes" style="display:inline-block; padding:12px 20px; background:#ffd700; color:#333; border-radius:10px; text-decoration:none;">祝福</a>
+          <a href="#/gallery" style="display:inline-block; padding:12px 20px; background:#7ad0ff; color:#033; border-radius:10px; text-decoration:none;">相册</a>
+          <a href="#/message" style="display:inline-block; padding:12px 20px; background:#a78bfa; color:#fff; border-radius:10px; text-decoration:none;">留言</a>
+        </nav>
+
+        <section style="margin-top:36px; color:#444;">
+          <h2>一点小说明</h2>
+          <p>网站由 Vue + Vite 构建，若页面展示为空白，请确保 JavaScript 已启用，或刷新页面以加载最新资源。</p>
+          <p>若需要离线查看，建议先运行本地预览：</p>
+          <pre style="display:inline-block; padding:8px 12px; background:#f5f5f5; border-radius:6px;">npm run preview</pre>
+        </section>
+      </main>
+    </div>
     
   </body>
 </html>
